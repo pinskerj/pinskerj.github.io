@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12-05",
   "notes": "Status Match rule book. Edit this file to update programs/links, bump version, rebuild.",
   "programs": [
@@ -194,30 +194,34 @@
       "toProgram": "marriott",
       "toTier": "Gold",
       "method": "benefit",
-      "url": "https://travel-partner.marriott.com/united/en-us/",
+      "url": "https://www.getrewardsplus.com/",
       "email": "",
       "cost": "Free",
-      "duration": "Rest of calendar year; renews while you requalify",
-      "notes": "RewardsPlus: register to link accounts. Not for trial status from a United status match challenge.",
+      "duration": "Generally the rest of the calendar year granted",
+      "notes": "RewardsPlus: register at getrewardsplus.com (7–10 business days). Premier Gold, Platinum or 1K. Not for trial status. Limit: none stated.",
       "oncePerLifetime": false,
       "verified": true,
-      "source": "travel-partner.marriott.com/united/en-us/terms"
+      "source": "travel-partner.marriott.com/united/en-us/terms",
+      "terms": "https://travel-partner.marriott.com/united/en-us/terms",
+      "checked": "2026-12-05"
     },
     {
       "id": "marriott-united-silver",
       "fromProgram": "marriott",
-      "fromTier": "Platinum",
+      "fromTier": "Titanium",
       "toProgram": "united",
       "toTier": "Premier Silver",
       "method": "benefit",
-      "url": "https://travel-partner.marriott.com/united/en-us/",
+      "url": "https://www.getrewardsplus.com/",
       "email": "",
       "cost": "Free",
-      "duration": "While you hold Marriott Platinum",
-      "notes": "RewardsPlus, the other direction.",
+      "duration": "Generally the rest of the calendar year granted",
+      "notes": "RewardsPlus: Marriott Titanium or Ambassador gets Premier Silver (Platinum does not qualify). Limit: none stated.",
       "oncePerLifetime": false,
       "verified": true,
-      "source": "RewardsPlus terms"
+      "source": "RewardsPlus terms",
+      "terms": "https://travel-partner.marriott.com/united/en-us/terms",
+      "checked": "2026-12-05"
     },
     {
       "id": "united-avis-plus",
@@ -233,7 +237,8 @@
       "notes": "Premier Silver and Gold get Avis Preferred Plus.",
       "oncePerLifetime": false,
       "verified": true,
-      "source": "united.com car rental benefits"
+      "source": "united.com car rental benefits",
+      "terms": "https://www.united.com/en/us/fly/mileageplus/premier/benefits.html"
     },
     {
       "id": "united-avis-pc",
@@ -249,7 +254,8 @@
       "notes": "Premier Platinum and 1K get Avis President's Club.",
       "oncePerLifetime": false,
       "verified": true,
-      "source": "united.com car rental benefits"
+      "source": "united.com car rental benefits",
+      "terms": "https://www.united.com/en/us/fly/mileageplus/premier/benefits.html"
     },
     {
       "id": "delta-hertz-5star",
@@ -262,10 +268,12 @@
       "email": "",
       "cost": "Free",
       "duration": "While you hold Medallion status",
-      "notes": "Link SkyMiles and Hertz accounts. Silver and Gold get Five Star.",
+      "notes": "Link Hertz in SkyMiles 'Other Loyalty Programs', then Enroll at delta.com/hertz; up to 8 weeks. Kept while Medallion. Limit: none stated.",
       "oncePerLifetime": false,
       "verified": true,
-      "source": "delta.com/hertz"
+      "source": "delta.com/hertz",
+      "terms": "https://www.delta.com/us/en/skymiles/promotions/hertz-partnership",
+      "checked": "2026-12-05"
     },
     {
       "id": "delta-hertz-pc",
@@ -278,10 +286,12 @@
       "email": "",
       "cost": "Free",
       "duration": "While you hold Medallion status",
-      "notes": "Platinum and Diamond get President's Circle.",
+      "notes": "Link Hertz in SkyMiles 'Other Loyalty Programs', then Enroll at delta.com/hertz; up to 8 weeks. Kept while Medallion. Limit: none stated.",
       "oncePerLifetime": false,
       "verified": true,
-      "source": "delta.com/hertz"
+      "source": "delta.com/hertz",
+      "terms": "https://www.delta.com/us/en/skymiles/promotions/hertz-partnership",
+      "checked": "2026-12-05"
     },
     {
       "id": "avis-hertz-pc",
@@ -342,10 +352,12 @@
       "email": "",
       "cost": "Free",
       "duration": "Through Feb 28 of the second year after approval",
-      "notes": "Limit: one guide says National matches only once; a 2017–18 report suggests repeats. Unconfirmed.",
-      "oncePerLifetime": true,
-      "verified": false,
-      "source": "Emerald Club status form"
+      "notes": "Upload a statement or card at status.emeraldclub.com (40+ programs accepted). Keep: Executive 12+ rentals, Executive Elite 25+ rentals in the next year. Limit: none stated on National's page.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "Emerald Club status form",
+      "terms": "https://www.nationalcar.com/en/support/car-rental-faqs/higher-status-with-competitor-match.html",
+      "checked": "2026-12-05"
     },
     {
       "id": "avis-national",
@@ -358,10 +370,12 @@
       "email": "",
       "cost": "Free",
       "duration": "Through Feb 28 of the second year after approval",
-      "notes": "Limit: one guide says National matches only once; a 2017–18 report suggests repeats. Unconfirmed.",
-      "oncePerLifetime": true,
-      "verified": false,
-      "source": "Emerald Club status form"
+      "notes": "Upload a statement or card at status.emeraldclub.com (40+ programs accepted). Keep: Executive 12+ rentals, Executive Elite 25+ rentals in the next year. Limit: none stated on National's page.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "Emerald Club status form",
+      "terms": "https://www.nationalcar.com/en/support/car-rental-faqs/higher-status-with-competitor-match.html",
+      "checked": "2026-12-05"
     },
     {
       "id": "marriott-national",
@@ -374,10 +388,12 @@
       "email": "",
       "cost": "Free",
       "duration": "Through Feb 28 of the second year after approval",
-      "notes": "Blogs report Marriott Gold+ matches; one 2026 list says only Avis/Hertz accepted. Worth trying. Limit: one guide says National matches only once; a 2017–18 report suggests repeats. Unconfirmed.",
-      "oncePerLifetime": true,
+      "notes": "Upload a statement or card at status.emeraldclub.com (40+ programs accepted). Keep: Executive 12+ rentals, Executive Elite 25+ rentals in the next year. Limit: none stated on National's page.",
+      "oncePerLifetime": false,
       "verified": false,
-      "source": "blogs (conflicting)"
+      "source": "blogs (conflicting)",
+      "terms": "https://www.nationalcar.com/en/support/car-rental-faqs/higher-status-with-competitor-match.html",
+      "checked": "2026-12-05"
     },
     {
       "id": "hyatt-national",
@@ -390,10 +406,12 @@
       "email": "",
       "cost": "Free",
       "duration": "Through Feb 28 of the second year after approval",
-      "notes": "Limit: one guide says National matches only once; a 2017–18 report suggests repeats. Unconfirmed.",
-      "oncePerLifetime": true,
+      "notes": "Upload a statement or card at status.emeraldclub.com (40+ programs accepted). Keep: Executive 12+ rentals, Executive Elite 25+ rentals in the next year. Limit: none stated on National's page.",
+      "oncePerLifetime": false,
       "verified": false,
-      "source": "blogs"
+      "source": "blogs",
+      "terms": "https://www.nationalcar.com/en/support/car-rental-faqs/higher-status-with-competitor-match.html",
+      "checked": "2026-12-05"
     },
     {
       "id": "marriott-hilton-gold",
@@ -406,10 +424,12 @@
       "email": "",
       "cost": "Free, then stays",
       "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
-      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months. Only for Base/Silver members. Limit: once per lifetime (Hilton's official FAQ).",
+      "notes": "Only Base/Silver members. Screenshot (.jpg) of status plus a stay with that brand in the last 24 months; online form, 7–12 business days. Keep: 6 nights in 90 days for Gold, 12 for Diamond (reward stays don't count). Limit: once per lifetime of membership (Hilton FAQ).",
       "oncePerLifetime": true,
-      "verified": false,
-      "source": "hilton.com status match FAQ"
+      "verified": true,
+      "source": "hilton.com status match FAQ",
+      "terms": "https://hilton.com/en/p/hilton-honors/status-match/faq",
+      "checked": "2026-12-05"
     },
     {
       "id": "ihg-hilton-gold",
@@ -422,10 +442,12 @@
       "email": "",
       "cost": "Free, then stays",
       "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
-      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months. Only for Base/Silver members. Limit: once per lifetime (Hilton's official FAQ).",
+      "notes": "Only Base/Silver members. Screenshot (.jpg) of status plus a stay with that brand in the last 24 months; online form, 7–12 business days. Keep: 6 nights in 90 days for Gold, 12 for Diamond (reward stays don't count). Limit: once per lifetime of membership (Hilton FAQ).",
       "oncePerLifetime": true,
-      "verified": false,
-      "source": "hilton.com status match FAQ"
+      "verified": true,
+      "source": "hilton.com status match FAQ",
+      "terms": "https://hilton.com/en/p/hilton-honors/status-match/faq",
+      "checked": "2026-12-05"
     },
     {
       "id": "hyatt-hilton-gold",
@@ -438,10 +460,12 @@
       "email": "",
       "cost": "Free, then stays",
       "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
-      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months. Only for Base/Silver members. Limit: once per lifetime (Hilton's official FAQ).",
+      "notes": "Only Base/Silver members. Screenshot (.jpg) of status plus a stay with that brand in the last 24 months; online form, 7–12 business days. Keep: 6 nights in 90 days for Gold, 12 for Diamond (reward stays don't count). Limit: once per lifetime of membership (Hilton FAQ).",
       "oncePerLifetime": true,
-      "verified": false,
-      "source": "hilton.com status match FAQ"
+      "verified": true,
+      "source": "hilton.com status match FAQ",
+      "terms": "https://hilton.com/en/p/hilton-honors/status-match/faq",
+      "checked": "2026-12-05"
     },
     {
       "id": "accor-hilton-gold",
@@ -454,10 +478,12 @@
       "email": "",
       "cost": "Free, then stays",
       "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
-      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months. Only for Base/Silver members. Limit: once per lifetime (Hilton's official FAQ).",
+      "notes": "Only Base/Silver members. Screenshot (.jpg) of status plus a stay with that brand in the last 24 months; online form, 7–12 business days. Keep: 6 nights in 90 days for Gold, 12 for Diamond (reward stays don't count). Limit: once per lifetime of membership (Hilton FAQ).",
       "oncePerLifetime": true,
-      "verified": false,
-      "source": "hilton.com status match FAQ"
+      "verified": true,
+      "source": "hilton.com status match FAQ",
+      "terms": "https://hilton.com/en/p/hilton-honors/status-match/faq",
+      "checked": "2026-12-05"
     },
     {
       "id": "marriott-iprefer",
@@ -470,10 +496,11 @@
       "email": "",
       "cost": "Free",
       "duration": "About 1 year",
-      "notes": "You report I Prefer matches; no public match page found. Contact I Prefer member services.",
+      "notes": "I Prefer's site shows no status match (tiers are points-based). You report they match on request — ask member services. Limit: unknown.",
       "oncePerLifetime": false,
       "verified": false,
-      "source": "user"
+      "source": "user",
+      "checked": "2026-12-05"
     },
     {
       "id": "marriott-hyatt",
@@ -505,7 +532,8 @@
       "notes": "A standard challenge was reported open for requests through Dec 21, 2026 (date unclear). Limit: once every 3 years (United; waived for some promos).",
       "oncePerLifetime": true,
       "verified": false,
-      "source": "CNBC Oct 2026 / blogs"
+      "source": "CNBC Oct 2026 / blogs",
+      "terms": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
     },
     {
       "id": "american-united",
@@ -521,7 +549,8 @@
       "notes": "Limit: once every 3 years (United; waived for some promos).",
       "oncePerLifetime": true,
       "verified": false,
-      "source": "blogs"
+      "source": "blogs",
+      "terms": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
     },
     {
       "id": "united-delta",
@@ -530,14 +559,16 @@
       "toProgram": "delta",
       "toTier": "Platinum Medallion",
       "method": "challenge",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/medallion-status-match",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
       "email": "",
-      "cost": "Flights",
-      "duration": "3-month challenge; status to Jan 31, 2028 if completed",
-      "notes": "Only Silver, Gold or Platinum Medallion offered (no Diamond). Limit: unconfirmed — check Delta's 2026 T&Cs.",
+      "cost": "Flights ($3,750 MQDs for Platinum)",
+      "duration": "90 days; status to Jan 31, 2028 if completed",
+      "notes": "Enroll online through Dec 31, 2026. Keep: earn MQDs in 90 days (Silver $1,250, Gold $2,500, Platinum $3,750) plus 1 Delta flight. Premier Platinum/1K → Platinum, Gold → Gold, Silver → Silver. No Diamond. Excluded if you had matched/promo Medallion 2023–2026. Limit: once every 3 years (Delta T&Cs).",
       "oncePerLifetime": true,
-      "verified": false,
-      "source": "blogs"
+      "verified": true,
+      "source": "delta.com Status Match Challenge 2026 T&Cs",
+      "terms": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "checked": "2026-12-05"
     },
     {
       "id": "united-american",
@@ -553,23 +584,27 @@
       "notes": "Instant Status Pass: send screenshots (name, Premier activity previous year and year to date, card with expiry). To keep Platinum earn 25,000 Loyalty Points in the first 4 months (Gold 13,000, Platinum Pro 42,000, Exec Plat 67,000). Not for members who already hold equal or higher AA status. Allow 4 weeks. Limit: once every 2 years (American's terms, under 'Status match terms and conditions').",
       "oncePerLifetime": true,
       "verified": true,
-      "source": "aa.com status match terms"
+      "source": "aa.com status match terms",
+      "terms": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html",
+      "checked": "2026-12-05"
     },
     {
       "id": "united-southwest",
       "fromProgram": "united",
       "fromTier": "Premier Gold",
       "toProgram": "southwest",
-      "toTier": "A-List",
+      "toTier": "A-List Preferred",
       "method": "match",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "url": "https://support.southwest.com/helpcenter/loyalty-status-match",
       "email": "",
       "cost": "Free",
-      "duration": "120 days",
-      "notes": "Southwest status match open through Dec 30, 2026 for elites of other airlines. Limit: none stated.",
-      "oncePerLifetime": false,
+      "duration": "120 days; 12 months if you fly 6 round trips or earn 23,000 points in that time",
+      "notes": "Register through Dec 30, 2026 with proof of status. United Silver → A-List; Gold/Platinum/1K → A-List Preferred. Limit: once in any 12 months, and not if you had promo A-List in the last 12 months (Southwest T&Cs).",
+      "oncePerLifetime": true,
       "verified": true,
-      "source": "southwest.com/rapid-rewards/promotions/status-match"
+      "source": "southwest.com status match T&Cs",
+      "terms": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "checked": "2026-12-05"
     },
     {
       "id": "united-jetblue",
@@ -585,7 +620,8 @@
       "notes": "Match to Mosaic (1 or 2 depending on tier). Limit: unconfirmed.",
       "oncePerLifetime": true,
       "verified": false,
-      "source": "blogs"
+      "source": "blogs",
+      "terms": "https://www.jetblue.com/trueblue/mosaic"
     },
     {
       "id": "jetblue-southwest",
@@ -594,14 +630,16 @@
       "toProgram": "southwest",
       "toTier": "A-List Preferred",
       "method": "match",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "url": "https://support.southwest.com/helpcenter/loyalty-status-match",
       "email": "",
       "cost": "Free",
       "duration": "120 days",
-      "notes": "Mosaic 1 → A-List; Mosaic 2–4 → A-List Preferred. Open through Dec 30, 2026. Limit: none stated.",
-      "oncePerLifetime": false,
+      "notes": "Mosaic 1 → A-List; Mosaic 2–4 → A-List Preferred. Register through Dec 30, 2026. Limit: once in any 12 months (Southwest T&Cs).",
+      "oncePerLifetime": true,
       "verified": true,
-      "source": "southwest.com status match terms"
+      "source": "southwest.com status match terms",
+      "terms": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "checked": "2026-12-05"
     },
     {
       "id": "southwest-jetblue",
@@ -617,7 +655,8 @@
       "notes": "A-List or A-List Preferred → Mosaic 2. Limit: unconfirmed.",
       "oncePerLifetime": false,
       "verified": false,
-      "source": "Upgraded Points / AwardWallet 2026"
+      "source": "Upgraded Points / AwardWallet 2026",
+      "terms": "https://www.jetblue.com/trueblue/mosaic"
     }
   ]
 }
