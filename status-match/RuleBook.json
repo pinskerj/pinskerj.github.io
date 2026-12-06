@@ -1,0 +1,591 @@
+{
+  "version": 2,
+  "updated": "2026-12-06",
+  "notes": "Status Match rule book. Edit this file to update programs/links, bump version, rebuild.",
+  "programs": [
+    {
+      "id": "united",
+      "name": "United MileagePlus",
+      "kind": "airline",
+      "tiers": [
+        "Premier Silver",
+        "Premier Gold",
+        "Premier Platinum",
+        "Premier 1K"
+      ],
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier.html"
+    },
+    {
+      "id": "delta",
+      "name": "Delta SkyMiles",
+      "kind": "airline",
+      "tiers": [
+        "Silver Medallion",
+        "Gold Medallion",
+        "Platinum Medallion",
+        "Diamond Medallion"
+      ],
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/overview"
+    },
+    {
+      "id": "american",
+      "name": "American AAdvantage",
+      "kind": "airline",
+      "tiers": [
+        "Gold",
+        "Platinum",
+        "Platinum Pro",
+        "Executive Platinum"
+      ],
+      "url": "https://www.aa.com/i18n/aadvantage-program/aadvantage-program.jsp"
+    },
+    {
+      "id": "southwest",
+      "name": "Southwest Rapid Rewards",
+      "kind": "airline",
+      "tiers": [
+        "A-List",
+        "A-List Preferred"
+      ],
+      "url": "https://www.southwest.com/rapid-rewards/"
+    },
+    {
+      "id": "jetblue",
+      "name": "JetBlue TrueBlue",
+      "kind": "airline",
+      "tiers": [
+        "Mosaic 1",
+        "Mosaic 2",
+        "Mosaic 3",
+        "Mosaic 4"
+      ],
+      "url": "https://www.jetblue.com/trueblue/mosaic"
+    },
+    {
+      "id": "marriott",
+      "name": "Marriott Bonvoy",
+      "kind": "hotel",
+      "tiers": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Titanium",
+        "Ambassador"
+      ],
+      "url": "https://www.marriott.com/loyalty/member-benefits.mi"
+    },
+    {
+      "id": "hilton",
+      "name": "Hilton Honors",
+      "kind": "hotel",
+      "tiers": [
+        "Silver",
+        "Gold",
+        "Diamond"
+      ],
+      "url": "https://www.hilton.com/en/hilton-honors/member-benefits/"
+    },
+    {
+      "id": "hyatt",
+      "name": "World of Hyatt",
+      "kind": "hotel",
+      "tiers": [
+        "Discoverist",
+        "Explorist",
+        "Globalist"
+      ],
+      "url": "https://world.hyatt.com/content/gp/en/tiers-and-benefits.html"
+    },
+    {
+      "id": "ihg",
+      "name": "IHG One Rewards",
+      "kind": "hotel",
+      "tiers": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond"
+      ],
+      "url": "https://www.ihg.com/onerewards/content/us/en/member-benefits"
+    },
+    {
+      "id": "accor",
+      "name": "Accor ALL",
+      "kind": "hotel",
+      "tiers": [
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Diamond"
+      ],
+      "url": "https://all.accor.com/loyalty-program/status-benefits/index.en.shtml"
+    },
+    {
+      "id": "iprefer",
+      "name": "I Prefer Hotel Rewards",
+      "kind": "hotel",
+      "tiers": [
+        "Silver",
+        "Gold",
+        "Titanium"
+      ],
+      "url": "https://iprefer.com/"
+    },
+    {
+      "id": "avis",
+      "name": "Avis Preferred",
+      "kind": "car",
+      "tiers": [
+        "Preferred",
+        "Preferred Plus",
+        "President's Club"
+      ],
+      "url": "https://www.avis.com/en/loyalty-profile/avis-preferred"
+    },
+    {
+      "id": "budget",
+      "name": "Budget Fastbreak",
+      "kind": "car",
+      "tiers": [
+        "Fastbreak"
+      ],
+      "url": "https://www.budget.com/en/fastbreak"
+    },
+    {
+      "id": "hertz",
+      "name": "Hertz Gold Plus Rewards",
+      "kind": "car",
+      "tiers": [
+        "Gold",
+        "Five Star",
+        "President's Circle"
+      ],
+      "url": "https://www.hertz.com/us/en/loyalty"
+    },
+    {
+      "id": "national",
+      "name": "National Emerald Club",
+      "kind": "car",
+      "tiers": [
+        "Emerald Club",
+        "Executive",
+        "Executive Elite"
+      ],
+      "url": "https://www.nationalcar.com/en/emerald-club.html"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise Plus",
+      "kind": "car",
+      "tiers": [
+        "Plus",
+        "Silver",
+        "Gold",
+        "Platinum"
+      ],
+      "url": "https://www.enterprise.com/en/enterprise-plus.html"
+    }
+  ],
+  "links": [
+    {
+      "id": "united-marriott-gold",
+      "fromProgram": "united",
+      "fromTier": "Premier Gold",
+      "toProgram": "marriott",
+      "toTier": "Gold",
+      "method": "benefit",
+      "url": "https://travel-partner.marriott.com/united/en-us/",
+      "email": "",
+      "cost": "Free",
+      "duration": "Rest of calendar year; renews while you requalify",
+      "notes": "RewardsPlus: register to link accounts. Not for trial status from a United status match challenge.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "travel-partner.marriott.com/united/en-us/terms"
+    },
+    {
+      "id": "marriott-united-silver",
+      "fromProgram": "marriott",
+      "fromTier": "Platinum",
+      "toProgram": "united",
+      "toTier": "Premier Silver",
+      "method": "benefit",
+      "url": "https://travel-partner.marriott.com/united/en-us/",
+      "email": "",
+      "cost": "Free",
+      "duration": "While you hold Marriott Platinum",
+      "notes": "RewardsPlus, the other direction.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "RewardsPlus terms"
+    },
+    {
+      "id": "united-avis-plus",
+      "fromProgram": "united",
+      "fromTier": "Premier Silver",
+      "toProgram": "avis",
+      "toTier": "Preferred Plus",
+      "method": "benefit",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/benefits.html",
+      "email": "",
+      "cost": "Free",
+      "duration": "While you hold United status",
+      "notes": "Premier Silver and Gold get Avis Preferred Plus.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "united.com car rental benefits"
+    },
+    {
+      "id": "united-avis-pc",
+      "fromProgram": "united",
+      "fromTier": "Premier Platinum",
+      "toProgram": "avis",
+      "toTier": "President's Club",
+      "method": "benefit",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/benefits.html",
+      "email": "",
+      "cost": "Free",
+      "duration": "While you hold United status",
+      "notes": "Premier Platinum and 1K get Avis President's Club.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "united.com car rental benefits"
+    },
+    {
+      "id": "delta-hertz-5star",
+      "fromProgram": "delta",
+      "fromTier": "Gold Medallion",
+      "toProgram": "hertz",
+      "toTier": "Five Star",
+      "method": "benefit",
+      "url": "https://www.delta.com/us/en/skymiles/promotions/hertz-partnership",
+      "email": "",
+      "cost": "Free",
+      "duration": "While you hold Medallion status",
+      "notes": "Link SkyMiles and Hertz accounts. Silver and Gold get Five Star.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "delta.com/hertz"
+    },
+    {
+      "id": "delta-hertz-pc",
+      "fromProgram": "delta",
+      "fromTier": "Platinum Medallion",
+      "toProgram": "hertz",
+      "toTier": "President's Circle",
+      "method": "benefit",
+      "url": "https://www.delta.com/us/en/skymiles/promotions/hertz-partnership",
+      "email": "",
+      "cost": "Free",
+      "duration": "While you hold Medallion status",
+      "notes": "Platinum and Diamond get President's Circle.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "delta.com/hertz"
+    },
+    {
+      "id": "avis-hertz-pc",
+      "fromProgram": "avis",
+      "fromTier": "President's Club",
+      "toProgram": "hertz",
+      "toTier": "President's Circle",
+      "method": "email",
+      "url": "",
+      "email": "digitalmarketing@hertz.com",
+      "cost": "Free",
+      "duration": "About 1 year",
+      "notes": "Email name, Hertz Gold number and a screenshot of Avis status. Reported limit: once every 5 years.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "AutoSlash / AwardWallet blogs"
+    },
+    {
+      "id": "marriott-hertz",
+      "fromProgram": "marriott",
+      "fromTier": "Gold",
+      "toProgram": "hertz",
+      "toTier": "Five Star",
+      "method": "email",
+      "url": "",
+      "email": "",
+      "cost": "Free",
+      "duration": "About 1 year",
+      "notes": "Marriott elites can match to Hertz Five Star or President's Circle by email; tier mapping not published.",
+      "oncePerLifetime": false,
+      "verified": false,
+      "source": "AwardWallet, Mar 2026"
+    },
+    {
+      "id": "hertz-avis-pc",
+      "fromProgram": "hertz",
+      "fromTier": "President's Circle",
+      "toProgram": "avis",
+      "toTier": "President's Club",
+      "method": "email",
+      "url": "",
+      "email": "profile.update@avisbudget.com",
+      "cost": "Free",
+      "duration": "About 1 year",
+      "notes": "Email proof of status. Avis's formal match isn't officially open to U.S. residents; this is the known workaround.",
+      "oncePerLifetime": false,
+      "verified": false,
+      "source": "Upgraded Points"
+    },
+    {
+      "id": "hertz-national",
+      "fromProgram": "hertz",
+      "fromTier": "President's Circle",
+      "toProgram": "national",
+      "toTier": "Executive Elite",
+      "method": "match",
+      "url": "https://status.emeraldclub.com/",
+      "email": "",
+      "cost": "Free",
+      "duration": "2026 matches reportedly last to Feb 28, 2028",
+      "notes": "",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "Emerald Club status form"
+    },
+    {
+      "id": "avis-national",
+      "fromProgram": "avis",
+      "fromTier": "President's Club",
+      "toProgram": "national",
+      "toTier": "Executive Elite",
+      "method": "match",
+      "url": "https://status.emeraldclub.com/",
+      "email": "",
+      "cost": "Free",
+      "duration": "2026 matches reportedly last to Feb 28, 2028",
+      "notes": "",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "Emerald Club status form"
+    },
+    {
+      "id": "marriott-national",
+      "fromProgram": "marriott",
+      "fromTier": "Gold",
+      "toProgram": "national",
+      "toTier": "Executive Elite",
+      "method": "match",
+      "url": "https://status.emeraldclub.com/",
+      "email": "",
+      "cost": "Free",
+      "duration": "About 1 year",
+      "notes": "Blogs report Marriott Gold+ matches; one 2026 list says only Avis/Hertz accepted. Worth trying.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "blogs (conflicting)"
+    },
+    {
+      "id": "hyatt-national",
+      "fromProgram": "hyatt",
+      "fromTier": "Explorist",
+      "toProgram": "national",
+      "toTier": "Executive Elite",
+      "method": "match",
+      "url": "https://status.emeraldclub.com/",
+      "email": "",
+      "cost": "Free",
+      "duration": "About 1 year",
+      "notes": "",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "blogs"
+    },
+    {
+      "id": "marriott-hilton-gold",
+      "fromProgram": "marriott",
+      "fromTier": "Gold",
+      "toProgram": "hilton",
+      "toTier": "Gold",
+      "method": "match",
+      "url": "https://www.hilton.com/en/hilton-honors/status-match/",
+      "email": "",
+      "cost": "Free, then stays",
+      "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
+      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "hilton.com status match (end date unclear)"
+    },
+    {
+      "id": "ihg-hilton-gold",
+      "fromProgram": "ihg",
+      "fromTier": "Gold",
+      "toProgram": "hilton",
+      "toTier": "Gold",
+      "method": "match",
+      "url": "https://www.hilton.com/en/hilton-honors/status-match/",
+      "email": "",
+      "cost": "Free, then stays",
+      "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
+      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "hilton.com status match (end date unclear)"
+    },
+    {
+      "id": "hyatt-hilton-gold",
+      "fromProgram": "hyatt",
+      "fromTier": "Explorist",
+      "toProgram": "hilton",
+      "toTier": "Gold",
+      "method": "match",
+      "url": "https://www.hilton.com/en/hilton-honors/status-match/",
+      "email": "",
+      "cost": "Free, then stays",
+      "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
+      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "hilton.com status match (end date unclear)"
+    },
+    {
+      "id": "accor-hilton-gold",
+      "fromProgram": "accor",
+      "fromTier": "Gold",
+      "toProgram": "hilton",
+      "toTier": "Gold",
+      "method": "match",
+      "url": "https://www.hilton.com/en/hilton-honors/status-match/",
+      "email": "",
+      "cost": "Free, then stays",
+      "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
+      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "hilton.com status match (end date unclear)"
+    },
+    {
+      "id": "marriott-iprefer",
+      "fromProgram": "marriott",
+      "fromTier": "Platinum",
+      "toProgram": "iprefer",
+      "toTier": "Titanium",
+      "method": "email",
+      "url": "https://iprefer.com/",
+      "email": "",
+      "cost": "Free",
+      "duration": "About 1 year",
+      "notes": "You report I Prefer matches; no public match page found. Contact I Prefer member services.",
+      "oncePerLifetime": false,
+      "verified": false,
+      "source": "user"
+    },
+    {
+      "id": "marriott-hyatt",
+      "fromProgram": "marriott",
+      "fromTier": "Platinum",
+      "toProgram": "hyatt",
+      "toTier": "Explorist",
+      "method": "challenge",
+      "url": "https://world.hyatt.com/",
+      "email": "",
+      "cost": "Stays",
+      "duration": "Rest of year",
+      "notes": "Hyatt, IHG, Accor and Marriott run no public match in 2026, only targeted or invite-only challenges.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "2026 hotel match guides"
+    },
+    {
+      "id": "delta-united",
+      "fromProgram": "delta",
+      "fromTier": "Platinum Medallion",
+      "toProgram": "united",
+      "toTier": "Premier Platinum",
+      "method": "challenge",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "email": "",
+      "cost": "Flights",
+      "duration": "120-day challenge",
+      "notes": "Seasonal; the 2026 window closed June 30.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "CNBC Oct 2026 / blogs"
+    },
+    {
+      "id": "american-united",
+      "fromProgram": "american",
+      "fromTier": "Platinum",
+      "toProgram": "united",
+      "toTier": "Premier Platinum",
+      "method": "challenge",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "email": "",
+      "cost": "Flights",
+      "duration": "120-day challenge",
+      "notes": "Seasonal.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "blogs"
+    },
+    {
+      "id": "united-delta",
+      "fromProgram": "united",
+      "fromTier": "Premier Platinum",
+      "toProgram": "delta",
+      "toTier": "Platinum Medallion",
+      "method": "challenge",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/medallion-status-match",
+      "email": "",
+      "cost": "Flights",
+      "duration": "3-month challenge; status to Jan 31, 2028 if completed",
+      "notes": "",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "blogs"
+    },
+    {
+      "id": "united-american",
+      "fromProgram": "united",
+      "fromTier": "Premier Platinum",
+      "toProgram": "american",
+      "toTier": "Platinum",
+      "method": "challenge",
+      "url": "https://www.aa.com/i18n/aadvantage-program/aadvantage-program.jsp",
+      "email": "",
+      "cost": "Flights",
+      "duration": "Instant Status Pass",
+      "notes": "Last window ended Oct 15, 2026; periodic.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "blogs"
+    },
+    {
+      "id": "united-southwest",
+      "fromProgram": "united",
+      "fromTier": "Premier Gold",
+      "toProgram": "southwest",
+      "toTier": "A-List",
+      "method": "match",
+      "url": "https://www.southwest.com/rapid-rewards/",
+      "email": "",
+      "cost": "Free",
+      "duration": "90 days",
+      "notes": "Offered periodically to other domestic elites.",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "blogs"
+    },
+    {
+      "id": "united-jetblue",
+      "fromProgram": "united",
+      "fromTier": "Premier Platinum",
+      "toProgram": "jetblue",
+      "toTier": "Mosaic 2",
+      "method": "match",
+      "url": "https://www.jetblue.com/trueblue/mosaic",
+      "email": "",
+      "cost": "Free",
+      "duration": "3 months, then fly to keep it",
+      "notes": "Match to Mosaic (1 or 2 depending on tier).",
+      "oncePerLifetime": true,
+      "verified": false,
+      "source": "blogs"
+    }
+  ]
+}
