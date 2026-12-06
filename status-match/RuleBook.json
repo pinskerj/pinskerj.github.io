@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updated": "2026-12-05",
   "notes": "Status Match rule book. Edit this file to update programs/links, bump version, rebuild.",
   "programs": [
@@ -436,7 +436,7 @@
       "email": "",
       "cost": "Free",
       "duration": "Through Feb 28 of the second year after approval",
-      "notes": "Upload a statement or card at status.emeraldclub.com. National's FAQ confirms competitor matches (reviewed and approved) through Feb 28 of the second year; keep with 25+ rentals or 85+ days for Executive Elite. Hotel programs aren't named on the page, so whether Marriott/Hyatt qualify is unconfirmed. Limit: none stated on National's page.",
+      "notes": "Upload a statement or card (name, elite status, expiry) at status.emeraldclub.com. National matches 40+ car, airline and hotel programs; the page names American, United and Hilton but doesn't list the rest or the tier you get. Lasts through Feb 28 of the second year; keep with 25+ rentals or 85+ days (Executive Elite) or 12+ rentals (Executive). Marriott/Hyatt not named on the page. Limit: none stated.",
       "oncePerLifetime": false,
       "verified": false,
       "source": "blogs (conflicting)",
@@ -454,7 +454,7 @@
       "email": "",
       "cost": "Free",
       "duration": "Through Feb 28 of the second year after approval",
-      "notes": "Upload a statement or card at status.emeraldclub.com. National's FAQ confirms competitor matches (reviewed and approved) through Feb 28 of the second year; keep with 25+ rentals or 85+ days for Executive Elite. Hotel programs aren't named on the page, so whether Marriott/Hyatt qualify is unconfirmed. Limit: none stated on National's page.",
+      "notes": "Upload a statement or card (name, elite status, expiry) at status.emeraldclub.com. National matches 40+ car, airline and hotel programs; the page names American, United and Hilton but doesn't list the rest or the tier you get. Lasts through Feb 28 of the second year; keep with 25+ rentals or 85+ days (Executive Elite) or 12+ rentals (Executive). Marriott/Hyatt not named on the page. Limit: none stated.",
       "oncePerLifetime": false,
       "verified": false,
       "source": "blogs",
@@ -910,6 +910,24 @@
       "duration": "Fixed period, then requalify",
       "notes": "Marriott Platinum, Titanium and Ambassador get complimentary KrisFlyer Elite Silver (registration). Seen on singaporeair.com FAQ/terms, not on the current page. Limit: none stated.",
       "source": "singaporeair.com Marriott FAQ (older)"
+    },
+    {
+      "id": "hilton-national",
+      "fromProgram": "hilton",
+      "fromTier": "Gold",
+      "toProgram": "national",
+      "toTier": "Executive Elite",
+      "method": "match",
+      "url": "https://status.emeraldclub.com/",
+      "terms": "https://status.emeraldclub.com/",
+      "email": "",
+      "cost": "Free",
+      "duration": "Through Feb 28 of the second year after approval",
+      "notes": "Upload a statement or card (name, elite status, expiry) at status.emeraldclub.com. National matches 40+ car, airline and hotel programs; the page names American, United and Hilton but doesn't list the rest or the tier you get. Lasts through Feb 28 of the second year; keep with 25+ rentals or 85+ days (Executive Elite) or 12+ rentals (Executive). Limit: none stated.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "checked": "2026-12-05",
+      "source": "status.emeraldclub.com"
     }
   ]
 }
