@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12-05",
   "notes": "Status Match rule book. Edit this file to update programs/links, bump version, rebuild.",
   "programs": [
@@ -546,14 +546,14 @@
       "toProgram": "american",
       "toTier": "Platinum",
       "method": "challenge",
-      "url": "https://www.aa.com/i18n/aadvantage-program/aadvantage-program.jsp",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html",
       "email": "",
       "cost": "Flights",
-      "duration": "Instant Status Pass",
-      "notes": "Last window ended Oct 15, 2026; periodic. Limit: once every 2 years (NerdWallet).",
+      "duration": "4 months, then earn Loyalty Points every 4 months to keep it",
+      "notes": "Instant Status Pass: send screenshots (name, Premier activity previous year and year to date, card with expiry). To keep Platinum earn 25,000 Loyalty Points in the first 4 months (Gold 13,000, Platinum Pro 42,000, Exec Plat 67,000). Not for members who already hold equal or higher AA status. Allow 4 weeks. Limit: once every 2 years (American's terms, under 'Status match terms and conditions').",
       "oncePerLifetime": true,
-      "verified": false,
-      "source": "blogs"
+      "verified": true,
+      "source": "aa.com status match terms"
     },
     {
       "id": "united-southwest",
