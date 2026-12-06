@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "updated": "2026-12-05",
   "notes": "Status Match rule book. Edit this file to update programs/links, bump version, rebuild.",
   "programs": [
@@ -999,7 +999,7 @@
       "email": "",
       "cost": "Free",
       "oncePerLifetime": false,
-      "verified": false,
+      "verified": true,
       "checked": "2026-12-05",
       "method": "match",
       "terms": "https://www.sixt.com/help-center/articles/how-do-i-request-a-sixt-one-status-match-from-another-loyalty-program/",
@@ -1010,14 +1010,14 @@
       "fromTier": "Platinum",
       "toProgram": "sixt",
       "toTier": "Platinum",
-      "source": "sixt.com status match help (program listed)",
-      "notes": "Sixt lists this hotel program for SIXT ONE matches: start a chat on sixt.com and Sixt sends a personal link. Sixt keeps matched status to the end of the year after the year it's granted. Sixt doesn't publish which tier each program gets (Gold or Platinum, by your tier). Platinum is a guess. Limit: none stated."
+      "source": "sixt.com status match help",
+      "notes": "Sixt lists this hotel program for SIXT ONE matches: start a chat on sixt.com, get a personal link, upload proof. Sixt reviews your proof and emails your new tier; it doesn't publish which tier each status gets (Platinum here is a guess). Status lasts to the end of the year after it's granted. Limit: none stated."
     },
     {
       "email": "",
       "cost": "Free",
       "oncePerLifetime": false,
-      "verified": false,
+      "verified": true,
       "checked": "2026-12-05",
       "method": "match",
       "terms": "https://www.sixt.com/help-center/articles/how-do-i-request-a-sixt-one-status-match-from-another-loyalty-program/",
@@ -1028,8 +1028,8 @@
       "fromTier": "Platinum",
       "toProgram": "sixt",
       "toTier": "Platinum",
-      "source": "sixt.com status match help (program listed)",
-      "notes": "Sixt lists this hotel program for SIXT ONE matches: start a chat on sixt.com and Sixt sends a personal link. Sixt keeps matched status to the end of the year after the year it's granted. Sixt doesn't publish which tier each program gets (Gold or Platinum, by your tier). Platinum is a guess. Limit: none stated."
+      "source": "sixt.com status match help",
+      "notes": "Sixt lists this hotel program for SIXT ONE matches: start a chat on sixt.com, get a personal link, upload proof. Sixt reviews your proof and emails your new tier; it doesn't publish which tier each status gets (Platinum here is a guess). Status lasts to the end of the year after it's granted. Limit: none stated."
     },
     {
       "email": "",
@@ -1102,6 +1102,60 @@
       "toTier": "President's Club",
       "source": "Avis status match form; Avis FAQ names Sixt",
       "notes": "Avis matches earned status from other car rental companies up to President's Club (form: Avis number + screenshot; up to 10 business days). Its FAQ names Sixt. Which Sixt tier gets President's Club isn't published. Limit: none stated."
+    },
+    {
+      "id": "hertz-sixt",
+      "fromProgram": "hertz",
+      "fromTier": "President's Circle",
+      "toProgram": "sixt",
+      "toTier": "Platinum",
+      "method": "match",
+      "url": "https://www.sixt.com/help-center/articles/how-do-i-request-a-sixt-one-status-match-from-another-loyalty-program/",
+      "terms": "https://www.sixt.com/help-center/articles/how-do-i-request-a-sixt-one-status-match-from-another-loyalty-program/",
+      "email": "",
+      "cost": "Free",
+      "duration": "To the end of next year",
+      "oncePerLifetime": false,
+      "verified": true,
+      "checked": "2026-12-05",
+      "source": "sixt.com status match help",
+      "notes": "Sixt lists this rental program for SIXT ONE matches: pick it on sixt.com/partners, open Status Match, upload proof. Sixt reviews your proof and emails your new tier; it doesn't publish which tier each status gets (Platinum here is a guess). Status lasts to the end of the year after it's granted. Limit: none stated."
+    },
+    {
+      "id": "avis-sixt",
+      "fromProgram": "avis",
+      "fromTier": "President's Club",
+      "toProgram": "sixt",
+      "toTier": "Platinum",
+      "method": "match",
+      "url": "https://www.sixt.com/help-center/articles/how-do-i-request-a-sixt-one-status-match-from-another-loyalty-program/",
+      "terms": "https://www.sixt.com/help-center/articles/how-do-i-request-a-sixt-one-status-match-from-another-loyalty-program/",
+      "email": "",
+      "cost": "Free",
+      "duration": "To the end of next year",
+      "oncePerLifetime": false,
+      "verified": true,
+      "checked": "2026-12-05",
+      "source": "sixt.com status match help",
+      "notes": "Sixt lists this rental program for SIXT ONE matches: pick it on sixt.com/partners, open Status Match, upload proof. Sixt reviews your proof and emails your new tier; it doesn't publish which tier each status gets (Platinum here is a guess). Status lasts to the end of the year after it's granted. Limit: none stated."
+    },
+    {
+      "id": "enterprise-sixt",
+      "fromProgram": "enterprise",
+      "fromTier": "Platinum",
+      "toProgram": "sixt",
+      "toTier": "Platinum",
+      "method": "match",
+      "url": "https://www.sixt.com/help-center/articles/how-do-i-request-a-sixt-one-status-match-from-another-loyalty-program/",
+      "terms": "https://www.sixt.com/help-center/articles/how-do-i-request-a-sixt-one-status-match-from-another-loyalty-program/",
+      "email": "",
+      "cost": "Free",
+      "duration": "To the end of next year",
+      "oncePerLifetime": false,
+      "verified": true,
+      "checked": "2026-12-05",
+      "source": "sixt.com status match help",
+      "notes": "Sixt lists this rental program for SIXT ONE matches: pick it on sixt.com/partners, open Status Match, upload proof. Sixt reviews your proof and emails your new tier; it doesn't publish which tier each status gets (Platinum here is a guess). Status lasts to the end of the year after it's granted. Limit: none stated."
     }
   ]
 }
