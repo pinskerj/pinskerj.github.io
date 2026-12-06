@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updated": "2026-12-06",
+  "version": 3,
+  "updated": "2026-12-07",
   "notes": "Status Match rule book. Edit this file to update programs/links, bump version, rebuild.",
   "programs": [
     {
@@ -294,7 +294,7 @@
       "email": "digitalmarketing@hertz.com",
       "cost": "Free",
       "duration": "About 1 year",
-      "notes": "Email name, Hertz Gold number and a screenshot of Avis status. Reported limit: once every 5 years.",
+      "notes": "Email name, Hertz Gold number and a screenshot of Avis status. Limit: a 'once every 5 years' rule is reported but unconfirmed. Hertz-matched status lasts to the end of the following year.",
       "oncePerLifetime": true,
       "verified": false,
       "source": "AutoSlash / AwardWallet blogs"
@@ -341,8 +341,8 @@
       "url": "https://status.emeraldclub.com/",
       "email": "",
       "cost": "Free",
-      "duration": "2026 matches reportedly last to Feb 28, 2028",
-      "notes": "",
+      "duration": "Through Feb 28 of the second year after approval",
+      "notes": "Limit: one guide says National matches only once; a 2017–18 report suggests repeats. Unconfirmed.",
       "oncePerLifetime": true,
       "verified": false,
       "source": "Emerald Club status form"
@@ -357,8 +357,8 @@
       "url": "https://status.emeraldclub.com/",
       "email": "",
       "cost": "Free",
-      "duration": "2026 matches reportedly last to Feb 28, 2028",
-      "notes": "",
+      "duration": "Through Feb 28 of the second year after approval",
+      "notes": "Limit: one guide says National matches only once; a 2017–18 report suggests repeats. Unconfirmed.",
       "oncePerLifetime": true,
       "verified": false,
       "source": "Emerald Club status form"
@@ -373,8 +373,8 @@
       "url": "https://status.emeraldclub.com/",
       "email": "",
       "cost": "Free",
-      "duration": "About 1 year",
-      "notes": "Blogs report Marriott Gold+ matches; one 2026 list says only Avis/Hertz accepted. Worth trying.",
+      "duration": "Through Feb 28 of the second year after approval",
+      "notes": "Blogs report Marriott Gold+ matches; one 2026 list says only Avis/Hertz accepted. Worth trying. Limit: one guide says National matches only once; a 2017–18 report suggests repeats. Unconfirmed.",
       "oncePerLifetime": true,
       "verified": false,
       "source": "blogs (conflicting)"
@@ -389,8 +389,8 @@
       "url": "https://status.emeraldclub.com/",
       "email": "",
       "cost": "Free",
-      "duration": "About 1 year",
-      "notes": "",
+      "duration": "Through Feb 28 of the second year after approval",
+      "notes": "Limit: one guide says National matches only once; a 2017–18 report suggests repeats. Unconfirmed.",
       "oncePerLifetime": true,
       "verified": false,
       "source": "blogs"
@@ -406,10 +406,10 @@
       "email": "",
       "cost": "Free, then stays",
       "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
-      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months.",
+      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months. Only for Base/Silver members. Limit: once per lifetime (Hilton's official FAQ).",
       "oncePerLifetime": true,
       "verified": false,
-      "source": "hilton.com status match (end date unclear)"
+      "source": "hilton.com status match FAQ"
     },
     {
       "id": "ihg-hilton-gold",
@@ -422,10 +422,10 @@
       "email": "",
       "cost": "Free, then stays",
       "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
-      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months.",
+      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months. Only for Base/Silver members. Limit: once per lifetime (Hilton's official FAQ).",
       "oncePerLifetime": true,
       "verified": false,
-      "source": "hilton.com status match (end date unclear)"
+      "source": "hilton.com status match FAQ"
     },
     {
       "id": "hyatt-hilton-gold",
@@ -438,10 +438,10 @@
       "email": "",
       "cost": "Free, then stays",
       "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
-      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months.",
+      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months. Only for Base/Silver members. Limit: once per lifetime (Hilton's official FAQ).",
       "oncePerLifetime": true,
       "verified": false,
-      "source": "hilton.com status match (end date unclear)"
+      "source": "hilton.com status match FAQ"
     },
     {
       "id": "accor-hilton-gold",
@@ -454,10 +454,10 @@
       "email": "",
       "cost": "Free, then stays",
       "duration": "90-day trial; 6 paid nights keeps Gold, 12 earns Diamond",
-      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months.",
+      "notes": "Hilton's standing status match: screenshot of status plus a stay with that brand in the last 24 months. Only for Base/Silver members. Limit: once per lifetime (Hilton's official FAQ).",
       "oncePerLifetime": true,
       "verified": false,
-      "source": "hilton.com status match (end date unclear)"
+      "source": "hilton.com status match FAQ"
     },
     {
       "id": "marriott-iprefer",
@@ -502,7 +502,7 @@
       "email": "",
       "cost": "Flights",
       "duration": "120-day challenge",
-      "notes": "Seasonal; the 2026 window closed June 30.",
+      "notes": "A standard challenge was reported open for requests through Dec 21, 2026 (date unclear). Limit: once every 3 years (United; waived for some promos).",
       "oncePerLifetime": true,
       "verified": false,
       "source": "CNBC Oct 2026 / blogs"
@@ -518,7 +518,7 @@
       "email": "",
       "cost": "Flights",
       "duration": "120-day challenge",
-      "notes": "Seasonal.",
+      "notes": "Limit: once every 3 years (United; waived for some promos).",
       "oncePerLifetime": true,
       "verified": false,
       "source": "blogs"
@@ -534,7 +534,7 @@
       "email": "",
       "cost": "Flights",
       "duration": "3-month challenge; status to Jan 31, 2028 if completed",
-      "notes": "",
+      "notes": "Only Silver, Gold or Platinum Medallion offered (no Diamond). Limit: unconfirmed — check Delta's 2026 T&Cs.",
       "oncePerLifetime": true,
       "verified": false,
       "source": "blogs"
@@ -550,7 +550,7 @@
       "email": "",
       "cost": "Flights",
       "duration": "Instant Status Pass",
-      "notes": "Last window ended Oct 15, 2026; periodic.",
+      "notes": "Last window ended Oct 15, 2026; periodic. Limit: once every 2 years (NerdWallet).",
       "oncePerLifetime": true,
       "verified": false,
       "source": "blogs"
@@ -562,14 +562,14 @@
       "toProgram": "southwest",
       "toTier": "A-List",
       "method": "match",
-      "url": "https://www.southwest.com/rapid-rewards/",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
       "email": "",
       "cost": "Free",
-      "duration": "90 days",
-      "notes": "Offered periodically to other domestic elites.",
-      "oncePerLifetime": true,
-      "verified": false,
-      "source": "blogs"
+      "duration": "120 days",
+      "notes": "Southwest status match open through Dec 30, 2026 for elites of other airlines. Limit: none stated.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "southwest.com/rapid-rewards/promotions/status-match"
     },
     {
       "id": "united-jetblue",
@@ -582,10 +582,42 @@
       "email": "",
       "cost": "Free",
       "duration": "3 months, then fly to keep it",
-      "notes": "Match to Mosaic (1 or 2 depending on tier).",
+      "notes": "Match to Mosaic (1 or 2 depending on tier). Limit: unconfirmed.",
       "oncePerLifetime": true,
       "verified": false,
       "source": "blogs"
+    },
+    {
+      "id": "jetblue-southwest",
+      "fromProgram": "jetblue",
+      "fromTier": "Mosaic 2",
+      "toProgram": "southwest",
+      "toTier": "A-List Preferred",
+      "method": "match",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "email": "",
+      "cost": "Free",
+      "duration": "120 days",
+      "notes": "Mosaic 1 → A-List; Mosaic 2–4 → A-List Preferred. Open through Dec 30, 2026. Limit: none stated.",
+      "oncePerLifetime": false,
+      "verified": true,
+      "source": "southwest.com status match terms"
+    },
+    {
+      "id": "southwest-jetblue",
+      "fromProgram": "southwest",
+      "fromTier": "A-List",
+      "toProgram": "jetblue",
+      "toTier": "Mosaic 2",
+      "method": "match",
+      "url": "https://www.jetblue.com/trueblue/mosaic",
+      "email": "",
+      "cost": "Free",
+      "duration": "Ongoing offer, no end date listed",
+      "notes": "A-List or A-List Preferred → Mosaic 2. Limit: unconfirmed.",
+      "oncePerLifetime": false,
+      "verified": false,
+      "source": "Upgraded Points / AwardWallet 2026"
     }
   ]
 }
