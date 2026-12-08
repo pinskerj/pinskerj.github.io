@@ -1,5 +1,54 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-07",
-  "cases": []
+  "cases": [
+    {
+      "title": "Apple Intelligence Siri $250M Settlement",
+      "officialURL": "https://www.smartphoneaisettlement.com/",
+      "claimURL": "https://www.smartphoneaisettlement.com/",
+      "deadline": "2026-12-21",
+      "summary": "US buyers of an iPhone 15 Pro, 15 Pro Max or any iPhone 16 between June 10, 2024 and March 29, 2025 who expected Apple Intelligence Siri features.",
+      "payout": "$25 per iPhone, pro rata up to $95",
+      "proof": "No receipt; iPhone serial number or Apple Account email",
+      "caseName": "Apple Intelligence false advertising",
+      "keywords": ["Apple", "iPhone", "Siri"],
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "Kroger $17M Prescription Drug Pricing Settlement",
+      "officialURL": "https://www.krogersavingsclubsettlement.com/",
+      "claimURL": "https://www.krogersavingsclubsettlement.com/submit-claim",
+      "deadline": "2026-12-21",
+      "summary": "Anyone in the US who paid part of a prescription at a Kroger-owned pharmacy (incl. Ralphs) using insurance, Dec 9, 2018 – Aug 23, 2026.",
+      "payout": "Pro rata share of $17M, scaled to amount paid",
+      "proof": "Notice ID and Confirmation Code for online claim; documentation at $8,000+",
+      "caseName": "Kroger Savings Club prescription pricing",
+      "keywords": ["Kroger", "Ralphs", "pharmacy", "prescription"],
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "GoodRx $32M Privacy Settlement",
+      "officialURL": "https://www.goodrxprivacysettlement.com/",
+      "claimURL": "https://www.goodrxprivacysettlement.com/file-not-noticed",
+      "deadline": "2026-12-29",
+      "summary": "Anyone in the US who used a GoodRx website, app or service (incl. GoodRx Gold, HeyDoctor, GoodRx Care) before April 20, 2024.",
+      "payout": "Equal share of $32M",
+      "proof": "None",
+      "caseName": "GoodRx privacy",
+      "keywords": ["GoodRx", "pharmacy", "prescription"],
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "Honda & Acura Low-Pressure Fuel Pump Settlement",
+      "officialURL": "https://www.settlement-claims.com/hondafuelpump/",
+      "claimURL": "https://www.settlement-claims.com/hondafuelpump/VinLookup.html",
+      "deadline": "2027-05-19",
+      "summary": "Owners or lessees of certain 2013–2023 Honda or Acura vehicles with Denso low-pressure fuel pumps. Check VIN.",
+      "payout": "Reimbursement of repair, towing and rental costs",
+      "proof": "VIN; repair receipts",
+      "caseName": "Honda Denso fuel pump",
+      "keywords": ["Honda", "Acura"],
+      "checked": "2026-12-07"
+    }
+  ]
 }
